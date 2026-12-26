@@ -1,0 +1,5 @@
+name: "portrait_photoset"
+title: "AI 电影写真套图"
+description: "用一张正脸照生成保持同一人脸的电影级写真套图（5 套共 40 个场景），当用户要求写真、套图、换装换场景头像、拿我的照片生成一组图时使用；先出样片锁定人脸参考，再分批生成逐张质检。"
+category: "Creation"
+include_in_prompt: false
